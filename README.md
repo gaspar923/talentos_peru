@@ -16,4 +16,4 @@
 3. En JS se creo una lista de trabajos de prueba, ademas de crear una plantilla e insertar estos en un DIV para mostrarlos en la pagina.
 
 ## LINKS
--   **[FIGMA]([https://laragon.org/download](https://www.figma.com/site/q46yffcl0CMut7dPVH5qWk/Untitled?node-id=0-1&t=aTkjAK3Z2oVKpZEa-1))**
+-   FIGMA : https://www.figma.com/site/q46yffcl0CMut7dPVH5qWk/Untitled?node-id=0-1&t=aTkjAK3Z2oVKpZEa-1
